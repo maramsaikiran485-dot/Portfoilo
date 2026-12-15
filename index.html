@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Maram Sai Kiran — computer science student interested in cybersecurity, cloud computing and AI.">
+  <title>Maram Sai Kiran | Portfolio</title>
+  <style>
+    :root { --bg:#080d18; --panel:#111d32; --accent:#00d4ff; --muted:#b8c2d3; --line:#263b59; }
+    * { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+    body { font-family:Segoe UI,Arial,sans-serif; background:var(--bg); color:#fff; line-height:1.6; }
+    header { position:sticky; top:0; z-index:10; display:flex; justify-content:space-between; align-items:center; gap:20px; padding:18px 8%; background:#101a2df2; backdrop-filter:blur(10px); }
+    .logo { color:var(--accent); font-size:1.35rem; font-weight:800; letter-spacing:1px; }
+    nav { display:flex; flex-wrap:wrap; gap:18px; }
+    nav a { color:#fff; text-decoration:none; font-size:.95rem; }
+    nav a:hover { color:var(--accent); }
+    section { padding:82px 10%; }
+    .hero { min-height:82vh; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; }
+    .eyebrow { color:var(--accent); font-weight:700; }
+    h1 { font-size:clamp(2.5rem,7vw,4.5rem); line-height:1.1; margin:14px 0; }
+    h1 span,.heading { color:var(--accent); }
+    .hero h2 { color:#d6deeb; font-size:clamp(1.1rem,3vw,1.5rem); font-weight:500; }
+    .intro { max-width:680px; color:var(--muted); margin:18px 0; }
+    .btn { display:inline-block; margin-top:12px; padding:12px 22px; border-radius:7px; background:var(--accent); color:#06111b; font-weight:700; text-decoration:none; }
+    .btn:hover { background:#fff; }
+    .heading { font-size:2rem; margin-bottom:25px; }
+    .about p { max-width:900px; color:var(--muted); }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px; }
+    .card { background:var(--panel); border:1px solid var(--line); padding:24px; border-radius:12px; transition:transform .2s,border-color .2s; }
+    .card:hover { transform:translateY(-5px); border-color:var(--accent); }
+    .card h3 { color:var(--accent); margin-bottom:10px; }
+    .card p { color:var(--muted); }
+    .skills { display:flex; flex-wrap:wrap; gap:12px; }
+    .skills span { padding:10px 17px; border-radius:7px; color:var(--accent); background:#14243b; border:1px solid #24506c; }
+    .contact p { color:var(--muted); margin:10px 0; }
+    .contact a:not(.btn) { color:var(--accent); }
+    footer { text-align:center; padding:25px; color:#aab4c5; background:#101a2d; }
+    @media(max-width:700px) {
+      header { flex-direction:column; }
+      nav { justify-content:center; gap:12px; }
+      section { padding:65px 7%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">SAI KIRAN.</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a>
+      <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <p class="eyebrow">HELLO, WELCOME TO MY PORTFOLIO</p>
+      <h1>I'm <span>Maram Sai Kiran</span></h1>
+      <h2>Computer Science Student | Aspiring Developer</h2>
+      <p class="intro">I am passionate about technology, programming, cybersecurity, cloud computing and artificial intelligence. I enjoy learning new technologies and developing ideas into practical projects.</p>
+      <a class="btn" href="#about">Explore My Portfolio</a>
+    </section>
+
+    <section class="about" id="about">
+      <h2 class="heading">About Me</h2>
+      <p>My name is Maram Sai Kiran. I am a student associated with the IIT Kharagpur OCN Department. I am interested in cybersecurity, artificial intelligence, cloud computing and web development. I continuously work to improve my programming, problem-solving and technical skills, with the goal of becoming a skilled technology professional.</p>
+    </section>
+
+    <section id="education">
+      <h2 class="heading">Education</h2>
+      <div class="cards">
+        <article class="card"><h3>IIT Kharagpur</h3><p>OCN Department — student affiliation.</p></article>
+        <article class="card"><h3>Computer Science</h3><p>Learning programming fundamentals, databases and core computing concepts.</p></article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="heading">Technical Skills & Learning</h2>
+      <div class="skills">
+        <span>Python</span><span>Java</span><span>C Programming</span><span>HTML</span>
+        <span>CSS</span><span>DBMS</span><span>Cybersecurity</span><span>AWS Cloud</span><span>GitHub</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="heading">Projects & Concepts</h2>
+      <div class="cards">
+        <article class="card"><h3>Women's Safety System</h3><p>A project concept for sending emergency SOS alerts and location information during critical situations.</p></article>
+        <article class="card"><h3>College Lab QR System</h3><p>A QR-based concept for reporting computer lab issues and tracking their resolution.</p></article>
+        <article class="card"><h3>Scholarship Finder</h3><p>A web application concept to help students discover scholarships and educational opportunities.</p></article>
+        <article class="card"><h3>ZTNA Security Research</h3><p>Exploring Zero Trust Network Access to strengthen network security and limit unauthorized access.</p></article>
+      </div>
+    </section>
+
+    <section id="interests">
+      <h2 class="heading">Areas of Interest</h2>
+      <div class="cards">
+        <article class="card"><h3>Cybersecurity</h3><p>Network security and ethical hacking.</p></article>
+        <article class="card"><h3>Artificial Intelligence</h3><p>Generative AI and AI agents.</p></article>
+        <article class="card"><h3>Cloud Computing</h3><p>AWS and cloud infrastructure.</p></article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="heading">Contact Me</h2>
+      <p>Email: <a href="mailto:YOUR_EMAIL@example.com">Add your email address</a></p>
+      <p>GitHub: <a href="https://github.com/YOUR_USERNAME">Add your GitHub profile</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/YOUR_USERNAME">Add your LinkedIn profile</a></p>
+      <a class="btn" href="mailto:YOUR_EMAIL@example.com">Get in Touch</a>
+    </section>
+  </main>
+
+  <footer>© 2026 Maram Sai Kiran. All rights reserved.</footer>
+</body>
+</html>
